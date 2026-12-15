@@ -1,0 +1,149 @@
+{
+ "firma": "Köhl Beratende Ingenieure",
+ "firma_genitiv": "von Köhl Beratende Ingenieure",
+ "stelle": "Projektleiter im Tiefbau (m/w/d)",
+ "ort": "Würzburg",
+ "plz": "97072",
+ "branche": "strassen_tiefbau",
+ "stelle_id": 1567,
+ "farbe_primary": "#0F3F93",
+ "farbe_secondary": "#717F7F",
+ "region_badge": "Würzburg & Umgebung",
+ "benefit_top": "30 + 3 Urlaubstage",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "30 + 3 Urlaubstage",
+  "Kurzer Freitag",
+  "Teilweise Homeoffice & flexible Arbeitszeiten",
+  "Weihnachtsgeld & vermögenswirksame Leistungen",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Jobrad-Leasing, Fahrtkostenzuschuss & Kita-Zuschuss",
+  "Hilfe bei der Wohnungssuche",
+  "Zentrale Lage in Würzburg",
+  "Flache Hierarchien, freundliches Arbeitsklima, Betriebsausflüge & regelmäßige Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Du betreust kommunale Infrastrukturmaßnahmen eigenverantwortlich – von der Grundlagenermittlung bis zur Objektbetreuung (HOAI Leistungsphasen 1–9)",
+  "Du planst und setzt Projekte um: Siedlungswasserwirtschaft, Verkehrsanlagen, Erschließungsmaßnahmen, Ortsdurchfahrten, Ortskernsanierung und Kläranlagen",
+  "Du präsentierst Projekte bei Auftraggebern und kommunalen Gremien und stimmst dich mit Behörden, Fachplanern und weiteren Beteiligten ab",
+  "Du führst und koordinierst Projektteams – je nach Interesse mit Schwerpunkt in Planung, Bauleitung oder als Projektverantwortlicher über alle Leistungsphasen"
+ ],
+ "anforderung": "Du hast ein abgeschlossenes Studium als Bauingenieur (m/w/d) (Dipl.-Ing. FH/TH, Bachelor oder Master) oder Umweltingenieur (m/w/d) – alternativ bist du staatlich geprüfter Bautechniker (m/w/d). Du bringst Berufserfahrung im Tiefbau und/oder in der kommunalen Infrastruktur mit, kennst MS Office, CAD, HOAI und VOB und trittst sicher gegenüber Auftraggebern und Behörden auf. Idealerweise hast du schon Projekte geleitet und Teams geführt.",
+ "fachrichtungen_frage": "Was ist dein fachlicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Bauingenieurwesen",
+   "icon": "🏗️",
+   "qualifikationen": [
+    {
+     "label": "Master / Diplom (FH/TH)",
+     "icon": "🎓"
+    },
+    {
+     "label": "Bachelor",
+     "icon": "📘"
+    },
+    {
+     "label": "Studium noch nicht abgeschlossen",
+     "icon": "✏️"
+    }
+   ]
+  },
+  {
+   "label": "Umweltingenieurwesen",
+   "icon": "💧",
+   "qualifikationen": [
+    {
+     "label": "Master / Diplom (FH/TH)",
+     "icon": "🎓"
+    },
+    {
+     "label": "Bachelor",
+     "icon": "📘"
+    },
+    {
+     "label": "Studium noch nicht abgeschlossen",
+     "icon": "✏️"
+    }
+   ]
+  },
+  {
+   "label": "Staatlich geprüfter Bautechniker",
+   "icon": "📐",
+   "qualifikationen": [
+    {
+     "label": "Abschluss vorhanden",
+     "icon": "🏅"
+    },
+    {
+     "label": "Weiterbildung läuft noch",
+     "icon": "✏️"
+    },
+    {
+     "label": "Andere Bau-Ausbildung",
+     "icon": "🦺"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Studium in anderem Fach",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Mehrjährige Praxis ohne Abschluss",
+     "icon": "💪"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1905",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "26",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Das Tiefbautechnische Büro Köhl in Würzburg bringt den Erfahrungsschatz aus über 110 Jahren mit: Das Team berät seine Auftraggeber umfassend, plant die Maßnahmen und begleitet sie bei der Ausführung – in jedem Projektabschnitt, von der Planung bis zur Ausführung."
+ },
+ "kunde_tab": "138 Köhl Würzburg",
+ "quelle": "https://koehl-tiefbau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-bauleiter-baustelle.jpg",
+ "bilder": [
+  "img/f02-planbesprechung.jpg",
+  "img/f03-pumpwerk.jpg",
+  "img/f04-buero-team.jpg",
+  "img/f05-team-baustelle.jpg",
+  "img/f06-erschliessung.jpg",
+  "img/f07-betriebsausflug.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Würzburg (97072)"
+ },
+ "meta_geo": [
+  "Konradstraße 9, 97072 Würzburg"
+ ]
+}
