@@ -1,0 +1,56 @@
+[
+ {
+  "logo": "logo-hd.png",
+  "primary": "#0F3F93",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN WÜRZBURG (97072)",
+  "headline": [
+   "Projektleiter im Tiefbau",
+   "(m/w/d)"
+  ],
+  "foto": "img/foto-hd-pumpwerk.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "checkliste": [
+   "30 + 3 Urlaubstage",
+   "Kurzer Freitag & teilweise Homeoffice",
+   "Unbefristet in Vollzeit"
+  ],
+  "name": "V03-checkliste",
+  "fokus": [
+   0.6,
+   0.35
+  ]
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#0F3F93",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN WÜRZBURG (97072)",
+  "headline": [
+   "Projektleiter im Tiefbau",
+   "(m/w/d)"
+  ],
+  "foto": "img/foto-hd-pumpwerk.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "checkliste": [
+   "30 + 3 Urlaubstage",
+   "Kurzer Freitag & teilweise Homeoffice",
+   "Unbefristet in Vollzeit"
+  ],
+  "name": "V03-checkliste_9x16",
+  "fokus": [
+   0.6,
+   0.35
+  ],
+  "format": "9x16",
+  "fokus_9x16": [
+   0.62,
+   0.3
+  ],
+  "zoom_9x16": 1.0
+ }
+]

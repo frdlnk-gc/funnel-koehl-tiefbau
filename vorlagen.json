@@ -1,0 +1,29 @@
+{
+ "firma": "Köhl Beratende Ingenieure",
+ "p": "#0F3F93",
+ "ort": "Würzburg",
+ "umg": "Würzburg · Kitzingen · Ochsenfurt",
+ "zentrum": [
+  49.7928539,
+  9.9486669
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Projektleiter im Tiefbau (m/w/d)",
+ "quote": "Spannende und abwechslungsreiche Projekte mit echtem Teamgeist.",
+ "q_photo": [
+  "img/foto-hd-buero-team.jpg",
+  "50% 40%"
+ ],
+ "sg_photo": [
+  "img/foto-hd-planbesprechung.jpg",
+  "50% 55%"
+ ],
+ "sg_ring": [
+  "KÖHL",
+  "WÜRZBURG"
+ ],
+ "sg_big": "1905",
+ "sg_big_size": 72,
+ "sg_small": "SEIT",
+ "sg_sub": "Unbefristet in Vollzeit – mit 30 + 3 Urlaubstagen und kurzem Freitag."
+}

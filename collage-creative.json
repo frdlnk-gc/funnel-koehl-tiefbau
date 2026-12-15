@@ -1,0 +1,36 @@
+{
+ "name": "V04-collage",
+ "logo": "logo-weiss.png",
+ "fotos": [
+  "img/foto-hd-planbesprechung.jpg",
+  "img/foto-hd-erschliessung.jpg",
+  "img/foto-hd-firmensitz.jpg"
+ ],
+ "fokus": [
+  [
+   0.5,
+   0.55
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.4
+  ]
+ ],
+ "primary": "#0F3F93",
+ "ink": "#1B1B1B",
+ "headline": [
+  "Projektleiter",
+  "im Tiefbau"
+ ],
+ "headline_zusatz": "(m/w/d)",
+ "ort": "Würzburg · Kitzingen · Ochsenfurt",
+ "cta": [
+  "Jetzt unverbindliches",
+  "Job-Angebot erhalten –",
+  "mit 1 Klick!"
+ ]
+}
