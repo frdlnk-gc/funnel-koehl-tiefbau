@@ -84,24 +84,6 @@
      "icon": "🦺"
     }
    ]
-  },
-  {
-   "label": "Anderer Bereich",
-   "icon": "🔄",
-   "qualifikationen": [
-    {
-     "label": "Studium in anderem Fach",
-     "icon": "🎓"
-    },
-    {
-     "label": "Ausbildung in anderem Beruf",
-     "icon": "📘"
-    },
-    {
-     "label": "Mehrjährige Praxis ohne Abschluss",
-     "icon": "💪"
-    }
-   ]
   }
  ],
  "fuehrerschein_optionen": [
